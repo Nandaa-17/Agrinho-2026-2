@@ -1,0 +1,43 @@
+{
+  "projeto": {
+    "titulo": "Agro Forte, Futuro Sustentável",
+    "descricao": "Aplicação web educativa sobre práticas agrícolas sustentáveis",
+    "tema": "agro-forte-futuro-sustentavel",
+    "ano": 2026,
+    "concurso": "Agrinho 2026"
+  },
+  "recursos": [
+    {
+      "titulo": "FAO - Organização das Nações Unidas para Agricultura",
+      "url": "https://www.fao.org/",
+      "descricao": "Recursos sobre segurança alimentar e agricultura sustentável"
+    },
+    {
+      "titulo": "Embrapa - Empresa Brasileira de Pesquisa Agropecuária",
+      "url": "https://www.embrapa.br/",
+      "descricao": "Pesquisas e inovações em agricultura brasileira"
+    },
+    {
+      "titulo": "Sustainable Agriculture - ONU",
+      "url": "https://www.un.org/sustainabledevelopment/",
+      "descricao": "Objetivos de Desenvolvimento Sustentável relacionados à agricultura"
+    }
+  ],
+  "topicos_expandidos": [
+    {
+      "id": "solo-saudavel",
+      "titulo": "Solo Saudável",
+      "conteudo": "Um solo saudável é a base da agricultura sustentável. Deve manter boa estrutura, conter matéria orgânica, ter atividade biológica adequada e pH balanceado."
+    },
+    {
+      "id": "agua-limpa",
+      "titulo": "Água Limpa",
+      "conteudo": "Proteger fontes de água através de práticas adequadas, evitando contaminação por fertilizantes e pesticidas."
+    },
+    {
+      "id": "biodiversidade",
+      "titulo": "Biodiversidade",
+      "conteudo": "Manter diferentes espécies de plantas e animais na propriedade garante estabilidade e produtividade a longo prazo."
+    }
+  ]
+}

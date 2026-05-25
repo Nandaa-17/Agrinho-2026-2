@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agro Forte, Futuro Sustentável - Educação sobre práticas agrícolas sustentáveis">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🌱 Agro Forte</div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#praticas">Práticas</a></li>
+                <li><a href="#inovacoes">Inovações</a></li>
+                <li><a href="#desafios">Desafios</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>Aprenda sobre práticas agrícolas que preservam o ambiente e garantem o futuro</p>
+            <button class="cta-button" onclick="document.getElementById('praticas').scrollIntoView({behavior: 'smooth'})">
+                Comece Agora
+            </button>
+        </div>
+    </section>
+
+    <!-- Práticas Sustentáveis -->
+    <section id="praticas" class="section">
+        <div class="container">
+            <h2>Práticas Sustentáveis</h2>
+            <div class="cards-grid" id="praticas-container">
+                <!-- Preenchido dinamicamente por script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Inovações -->
+    <section id="inovacoes" class="section alternate">
+        <div class="container">
+            <h2>Inovações no Agronegócio</h2>
+            <div class="cards-grid" id="inovacoes-container">
+                <!-- Preenchido dinamicamente por script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Desafios Interativos -->
+    <section id="desafios" class="section">
+        <div class="container">
+            <h2>Teste Seus Conhecimentos</h2>
+            <div class="quiz-container">
+                <div id="quiz-content">
+                    <!-- Preenchido dinamicamente por script.js -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section alternate">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu Email" required>
+                <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Agro Forte - Concurso Agrinho. Educação para um futuro sustentável.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
