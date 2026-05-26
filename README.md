@@ -43,6 +43,10 @@ Agrinho-2026-2/
 2. Abra `index.html` em um navegador
 3. Explore o conteúdo educativo
 
+## 🧪 Protótipo de IA
+
+Dentro da pasta `ia_leaf_classifier`, há um protótipo de aplicação em Streamlit para classificação de doenças em folhas. Ele aceita upload de imagem e mostra um diagnóstico de demonstração.
+
 ## 📝 Licença
 
 Projeto desenvolvido para fins educacionais.
